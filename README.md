@@ -16,7 +16,7 @@ On a 46-question evaluation set, reranking took top-1 accuracy from **87% to 96%
 
 `Python` `ChromaDB` `Sentence-Transformers` `Gemini` `Streamlit`
 
-### [SRM PrepTrack](https://github.com/Sahanain24/SRM-PrepTrack): AI placement-readiness platform (MCA final project)
+### [SRM PrepTrack](https://github.com/Sahanain24/SRM-PrepTrack): AI placement-readiness platform 
 AI-generated quizzes, a coding lab with AI-evaluated submissions, speech practice with AI feedback, aptitude and exam arenas, and role-based analytics for students, faculty, and leadership.
 
 `Next.js 15` `TypeScript` `Genkit` `MongoDB Atlas` `Tailwind` `shadcn/ui`
