@@ -4,7 +4,7 @@
 
 I build LLM-powered applications from start to finish: document pipelines, hybrid retrieval, evaluation, and the app people actually use.
 
-🔭 **Open to full-time GenAI / ML Engineer roles**
+ **Open to full-time GenAI / ML Engineer roles**
 
 ---
 
