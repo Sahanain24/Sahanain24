@@ -33,4 +33,4 @@ AI-generated quizzes, a coding lab with AI-evaluated submissions, speech practic
 ## 💼 Experience
 - **AI Intern**, Innoknowvex (Dec 2025 – Jan 2026)
 - **AWS Generative AI & Prompt Engineering** virtual internships (AICTE – EduSkills)
-- Author of a book chapter on **LLM architectures** (Shanlax Publications)
+  
