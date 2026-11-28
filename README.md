@@ -27,8 +27,8 @@ AI-generated quizzes, a coding lab with AI-evaluated submissions, speech practic
 
 - **GenAI:** RAG · Hybrid search · Reranking · Prompt engineering · Gemini · Genkit · OpenRouter · ChromaDB · Sentence-Transformers
 - **Languages:** Python · TypeScript · JavaScript · SQL
-- **Web:** Next.js · React · Flask · FastAPI · Streamlit · Tailwind CSS
-- **Data:** MongoDB · PostgreSQL / pgvector · SQLite
+- **Web:** Next.js · React · Flask · FastAPI · Streamlit · CSS
+- **Data:** MongoDB 
 
 ## 💼 Experience
 - **AI Intern**, Innoknowvex (Dec 2025 – Jan 2026)
